@@ -1,0 +1,62 @@
+export const SEED_CATEGORIES = [
+  { id: "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1", slug: "apparel", name: "Apparel" },
+  { id: "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2", slug: "home", name: "Home" },
+  { id: "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa3", slug: "tech", name: "Tech" },
+];
+
+export const SEED_PRODUCTS = [
+  {
+    id: "11111111-1111-1111-1111-111111111101",
+    sku: "TEE-LINEN-01",
+    name: "Washed Linen Tee",
+    description: "Breathable linen-cotton tee with a relaxed cut for everyday wear.",
+    priceCents: 4800,
+    categoryId: SEED_CATEGORIES[0].id,
+    imageUrl: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",
+  },
+  {
+    id: "11111111-1111-1111-1111-111111111102",
+    sku: "JKT-WOOL-02",
+    name: "Field Wool Jacket",
+    description: "Unlined wool jacket with horn buttons and a structured shoulder.",
+    priceCents: 18900,
+    categoryId: SEED_CATEGORIES[0].id,
+    imageUrl: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800",
+  },
+  {
+    id: "11111111-1111-1111-1111-111111111103",
+    sku: "MUG-CLAY-03",
+    name: "Stoneware Mug Set",
+    description: "Pair of hand-glazed stoneware mugs, 12 oz each.",
+    priceCents: 3600,
+    categoryId: SEED_CATEGORIES[1].id,
+    imageUrl: "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800",
+  },
+  {
+    id: "11111111-1111-1111-1111-111111111104",
+    sku: "LMP-BRASS-04",
+    name: "Brass Desk Lamp",
+    description: "Adjustable brass lamp with a linen shade and warm LED bulb.",
+    priceCents: 12400,
+    categoryId: SEED_CATEGORIES[1].id,
+    imageUrl: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800",
+  },
+  {
+    id: "11111111-1111-1111-1111-111111111105",
+    sku: "HP-STUDIO-05",
+    name: "Studio Headphones",
+    description: "Closed-back wireless headphones with 30-hour battery life.",
+    priceCents: 15900,
+    categoryId: SEED_CATEGORIES[2].id,
+    imageUrl: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+  },
+  {
+    id: "11111111-1111-1111-1111-111111111106",
+    sku: "KB-MECH-06",
+    name: "Compact Mechanical Keyboard",
+    description: "75% layout keyboard with hot-swap switches and USB-C.",
+    priceCents: 9900,
+    categoryId: SEED_CATEGORIES[2].id,
+    imageUrl: "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=800",
+  },
+];
