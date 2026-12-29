@@ -1,0 +1,16 @@
+FROM node:20-alpine
+WORKDIR /app
+
+ARG SERVICE_DIR
+ENV SERVICE_DIR=${SERVICE_DIR}
+
+COPY tsconfig.base.json ./
+COPY packages/shared ./packages/shared
+COPY ${SERVICE_DIR} ./${SERVICE_DIR}
+
+RUN cd packages/shared && npm install && npm run build
+RUN cd ${SERVICE_DIR} && npm install && npm run build
+
+WORKDIR /app/${SERVICE_DIR}
+ENV NODE_ENV=production
+CMD ["node", "dist/index.js"]
